@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Scam Shield</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <span class="shield-icon">🛡️</span>
+        <span class="title">AI Scam Shield</span>
+      </header>
+      <div id="status-section">
+        <div id="loading" class="hidden">
+          <div class="spinner"></div>
+          <p>Analyzing page...</p>
+        </div>
+        <div id="result" class="hidden"></div>
+        <div id="idle">
+          <p class="idle-text">Click <strong>Scan This Page</strong> to analyze the current URL.</p>
+        </div>
+      </div>
+      <button id="scan-btn">Scan This Page</button>
+      <a href="http://localhost:3000" target="_blank" class="dashboard-link">Open Dashboard →</a>
+    </div>
+    <script src="src/popup.js"></script>
+  </body>
+</html>

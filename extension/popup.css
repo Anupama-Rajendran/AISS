@@ -1,0 +1,82 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 320px;
+  min-height: 200px;
+  background: #0a0a0f;
+  color: #e5e7eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+#app { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  border-bottom: 1px solid #1f2937;
+  padding-bottom: 12px;
+}
+
+.shield-icon { font-size: 18px; }
+
+.idle-text { color: #6b7280; font-size: 13px; text-align: center; padding: 12px 0; }
+
+#scan-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s;
+}
+#scan-btn:hover { background: #1d4ed8; }
+#scan-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.dashboard-link {
+  text-align: center;
+  color: #6b7280;
+  font-size: 12px;
+  text-decoration: none;
+}
+.dashboard-link:hover { color: #9ca3af; }
+
+.hidden { display: none !important; }
+
+/* Result card */
+.result-card {
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid;
+}
+.result-card.SAFE     { background: rgba(34,197,94,.1);   border-color: rgba(34,197,94,.3);   color: #4ade80; }
+.result-card.LOW      { background: rgba(132,204,22,.1);  border-color: rgba(132,204,22,.3);  color: #a3e635; }
+.result-card.MEDIUM   { background: rgba(245,158,11,.1);  border-color: rgba(245,158,11,.3);  color: #fbbf24; }
+.result-card.HIGH     { background: rgba(239,68,68,.1);   border-color: rgba(239,68,68,.3);   color: #f87171; }
+.result-card.CRITICAL { background: rgba(124,58,237,.1);  border-color: rgba(124,58,237,.3);  color: #c084fc; }
+
+.result-level { font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+.result-score { font-size: 12px; opacity: 0.7; }
+.result-summary { color: #e5e7eb; font-size: 13px; margin-top: 6px; }
+.result-action { color: #9ca3af; font-size: 12px; margin-top: 4px; }
+
+/* Spinner */
+.spinner {
+  width: 24px; height: 24px;
+  border: 2px solid #1f2937;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+  margin: 0 auto 8px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+#loading { text-align: center; color: #6b7280; font-size: 13px; padding: 8px 0; }
