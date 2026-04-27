@@ -1,0 +1,12 @@
+{
+  "timestamp": "20260426_232722",
+  "scores": {
+    "faithfulness": 0.022,
+    "answer_relevancy": 0.647,
+    "context_precision": 0.2,
+    "context_recall": 0.133,
+    "overall": 0.251
+  },
+  "data_type": "mixed",
+  "data_type_note": "20 cases: scam + safe (SAFE cases score 0 on retrieval metrics, dragging overall down)"
+}

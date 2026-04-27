@@ -1,0 +1,12 @@
+{
+  "timestamp": "20260427_110450",
+  "data_type": "scam_only",
+  "data_type_note": "Scam/threat cases only \u2014 SAFE cases excluded for fair RAG retrieval measurement",
+  "scores": {
+    "faithfulness": 0.559,
+    "answer_relevancy": 0.792,
+    "context_precision": 0.818,
+    "context_recall": 0.714,
+    "overall": 0.721
+  }
+}

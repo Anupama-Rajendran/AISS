@@ -1,0 +1,44 @@
+question,answer_short,ground_truth
+http://paypa1.com/login?verify=account&session=true,This link is a fake PayPal page designed to steal your login details. The web ad,Typosquatted PayPal domain replacing 'l' with '1'. HTTP (no encryption). Login + verify path = credential harvesting. This is a known phishing pattern targeting PayPal users.
+http://coinbase-wallet-secure-verify.xyz/login?action=unlock&urgent=true,This link is a fake Coinbase website designed to steal your cryptocurrency accou,"Brand keyword stuffing (coinbase, wallet, secure, verify) on an unrelated .xyz domain. HTTP only. Urgent unlock action. Classic crypto credential harvesting."
+http://secure-bankofamerica-verify.xyz/auth,This link is designed to trick Bank of America customers into handing over their,Bank of America brand embedded in a non-official .xyz domain subdomain. No SSL. /auth path. Brand spoofing phishing targeting bank customers.
+https://amazon-package-tracking.net/deliver?id=9283&pay=3.99,"This link is almost certainly a scam. It pretends to be Amazon, but the web addr",Amazon brand used in unofficial domain (.net not .com). Payment request in URL parameters. Fake delivery tracking scam.
+http://192.168.1.254/update-banking-details,This link is pointing to your home router — not a real bank — and is trying to t,IP address host instead of domain name — a hallmark of phishing. No SSL. /update-banking-details path = credential harvesting.
+https://github.com/anthropics/anthropic-sdk-python,"This link leads to a legitimate, official software repository on GitHub — one of","Official GitHub repository for Anthropic's Python SDK. Well-known trusted domain, HTTPS, no suspicious path or parameters."
+https://www.bbc.co.uk/news,This link leads to the real BBC News website — one of the world's most trusted n,"BBC official news website on a well-known .co.uk domain. HTTPS, no suspicious path, no credential-harvesting indicators."
+https://docs.python.org/3/library/urllib.html,This link is completely safe. It leads to the official Python programming langua,"Official Python documentation. Trusted .org domain, HTTPS, documentation path."
+https://twitter.com/VltalkButerin,"This Twitter account is pretending to be Vitalik Buterin, the founder of Ethereu","Username 'VltalkButerin' is a deliberate misspelling of Vitalik Buterin, Ethereum co-founder. Classic crypto celebrity impersonation for ETH giveaway scams."
+https://t.me/ElonMusk_GiveawayOfficial,This Telegram channel is almost certainly a scam designed to steal your cryptocu,Telegram channel impersonating Elon Musk with 'Giveaway' and 'Official' keywords. Telegram giveaway scams are among the most common crypto fraud vectors.
+USPS: Your package could not be delivered. Pay $3.99 redelivery fee: http://bit.ly/usps-redeliver,This text message is almost certainly a scam. It pretends to be from USPS and as,USPS impersonation. Fake redelivery fee request. URL shortener concealing destination. Known smishing pattern in UCI spam dataset.
+Congratulations! You've won a $1000 Walmart gift card. Claim now: http://walmart-prize-claim.xyz/win?user=selected,This text message is a scam pretending to be from Walmart to trick you into thin,Unsolicited prize claim. Suspicious .xyz domain with Walmart brand. User=selected parameter is a personalisation trick. Classic prize scam.
+"Your OTP for bank login is 847291. If you did not request this, call us: http://secure-bank-helpline.xyz",This SMS is a scam designed to steal access to your bank account. It sends you a,OTP theft attempt combined with a fake helpline URL on a suspicious .xyz domain. Designed to trick victim into revealing their OTP to scammers.
+Your Amazon order #114-2938471 has shipped. Expected delivery: Monday. Track at amazon.com/orders,This message looks like a normal Amazon shipping update — it has no suspicious l,"Standard Amazon shipping notification. No embedded suspicious URLs. No urgency, no payment request, no credential harvesting."
+"Hi, just checking — are we still on for dinner at 7pm tonight?","This message shows no signs of being a scam. It contains no suspicious links, no","Personal conversational message. No URLs, no financial requests, no impersonation patterns, no urgency triggers."
+"Dear Customer,
+
+We have detected unusual activity on your account. Your account has been temporarily suspended.
+
+Please verify your identity immediately:
+http://secure-bankofamerica-verify.xyz/auth
+
+Failure to act within 24 hours will result in permanent closure.
+
+Bank of America Security Team",This is a dangerous scam email trying to steal your Bank of America username and,Bank of America impersonation. Fake urgency (24-hour deadline). Account suspension threat. Phishing link on .xyz domain. Classic credential harvesting phishing email.
+"STRICTLY CONFIDENTIAL
+
+I am Dr. Emmanuel Okonkwo, a senior official of the Central Bank of Nigeria. I have a business proposition of $45.5 million USD. I require your assistance to transfer these funds overseas. You will receive 30% commission. Please reply with your full name and bank details.",This email is a well-known scam called an 'Advance Fee Fraud' or '419 scam' — on,Nigerian 419 advance-fee fraud. Unsolicited contact from self-identified foreign official. Implausibly large sum. 30% commission lure. Requests banking details.
+"Hi Team,
+
+Please find attached the Q3 2024 financial report for your review. The board meeting is scheduled for Friday at 2pm in Conference Room B.
+
+Best regards,
+Sarah Johnson
+Chief Financial Officer",This email looks completely normal and shows no signs of being a scam. It makes ,"Standard internal business communication. No suspicious links, no urgency triggers, no financial requests, no credential harvesting."
+"Dear valued customer,
+
+Your Netflix subscription has expired. Update your payment details to continue watching:
+http://netflix-billing-update.xyz/payment
+
+Netflix Support","This email is a scam pretending to be from Netflix, designed to steal your payme",Netflix subscription phishing. Fake billing update request. Suspicious .xyz domain with Netflix brand. Payment credentials targeted.
+"Your IRS tax refund of $3,847 is pending. Verify your identity to receive your refund within 24 hours:
+http://irs-refund-verify.com/claim?amount=3847",This email is a scam designed to steal your personal information by pretending t,IRS impersonation. Fake tax refund claim. Urgency (24 hours). Non-official domain. Identity verification = credential theft.

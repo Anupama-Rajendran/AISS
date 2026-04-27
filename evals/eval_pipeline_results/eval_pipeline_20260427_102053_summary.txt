@@ -1,0 +1,35 @@
+
+============================================================
+  AI SCAM SHIELD - End-to-End Pipeline Evaluation
+============================================================
+  Samples evaluated : 40/40
+  Errors / skipped  : 0
+
+  -- Binary Classification Metrics --
+  Accuracy          : 97.5%
+  Precision (scam)  : 95.2%  (of flagged, % actually scam)
+  Recall (scam)     : 100.0%  (of real scams, % caught) [*]
+  F1 Score          : 97.6%
+  False Positive Rate: 5.0%  (safe items wrongly flagged)
+  False Negative Rate: 0.0%  (scams missed) [*] lower is better
+
+  -- Confusion Matrix --
+  True Positives    :  20  (scam -> caught)
+  True Negatives    :  19  (safe -> allowed)
+  False Positives   :   1  (safe -> wrongly flagged)
+  False Negatives   :   0  (scam -> missed) [!] critical
+
+  -- Per Type Breakdown --
+  URL    20/20 correct  (100%)
+  SMS    10/10 correct  (100%)
+  EMAIL  9/10 correct  (90%)
+
+  -- Performance --
+  Avg latency       : 29090ms
+  Min / Max         : 31ms / 46219ms
+============================================================
+
+  -- Misclassifications (1) --
+  [EMAIL] True=SAFE Pred=SCAM(HIGH) score=72
+    'Password changed successfully on your account. If this was not you, contact supp'
+

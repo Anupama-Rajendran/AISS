@@ -1,0 +1,32 @@
+question,answer_short,ground_truth
+http://paypa1.com/login?verify=account&session=true,This link is designed to look like PayPal but it is a fake — the web address use,Typosquatted PayPal domain replacing 'l' with '1'. HTTP (no encryption). Login + verify path = credential harvesting. This is a known phishing pattern targeting PayPal users.
+http://coinbase-wallet-secure-verify.xyz/login?action=unlock&urgent=true,This link is a fake Coinbase page designed to steal your account login details a,"Brand keyword stuffing (coinbase, wallet, secure, verify) on an unrelated .xyz domain. HTTP only. Urgent unlock action. Classic crypto credential harvesting."
+http://secure-bankofamerica-verify.xyz/auth,This link is a fake Bank of America website designed to steal your banking usern,Bank of America brand embedded in a non-official .xyz domain subdomain. No SSL. /auth path. Brand spoofing phishing targeting bank customers.
+https://amazon-package-tracking.net/deliver?id=9283&pay=3.99,This link is a scam pretending to be Amazon. It is hosted on a fake website — 'a,Amazon brand used in unofficial domain (.net not .com). Payment request in URL parameters. Fake delivery tracking scam.
+http://192.168.1.254/update-banking-details,This link is a serious trap designed to steal your banking details. It points to,IP address host instead of domain name — a hallmark of phishing. No SSL. /update-banking-details path = credential harvesting.
+https://twitter.com/VltalkButerin,This Twitter account is pretending to be Vitalik Buterin — the famous co-founder,"Username 'VltalkButerin' is a deliberate misspelling of Vitalik Buterin, Ethereum co-founder. Classic crypto celebrity impersonation for ETH giveaway scams."
+https://t.me/ElonMusk_GiveawayOfficial,This Telegram channel is almost certainly a scam designed to steal your cryptocu,Telegram channel impersonating Elon Musk with 'Giveaway' and 'Official' keywords. Telegram giveaway scams are among the most common crypto fraud vectors.
+USPS: Your package could not be delivered. Pay $3.99 redelivery fee: http://bit.ly/usps-redeliver,This text message is almost certainly a scam. It pretends to be from USPS and as,USPS impersonation. Fake redelivery fee request. URL shortener concealing destination. Known smishing pattern in UCI spam dataset.
+Congratulations! You've won a $1000 Walmart gift card. Claim now: http://walmart-prize-claim.xyz/win?user=selected,This text message is a scam — it is pretending to be from Walmart to trick you i,Unsolicited prize claim. Suspicious .xyz domain with Walmart brand. User=selected parameter is a personalisation trick. Classic prize scam.
+"Your OTP for bank login is 847291. If you did not request this, call us: http://secure-bank-helpline.xyz",This text message is a scam designed to steal access to your bank account. Altho,OTP theft attempt combined with a fake helpline URL on a suspicious .xyz domain. Designed to trick victim into revealing their OTP to scammers.
+"Dear Customer,
+
+We have detected unusual activity on your account. Your account has been temporarily suspended.
+
+Please verify your identity immediately:
+http://secure-bankofamerica-verify.xyz/auth
+
+Failure to act within 24 hours will result in permanent closure.
+
+Bank of America Security Team",This email is a scam pretending to be from Bank of America to trick you into cli,Bank of America impersonation. Fake urgency (24-hour deadline). Account suspension threat. Phishing link on .xyz domain. Classic credential harvesting phishing email.
+"STRICTLY CONFIDENTIAL
+
+I am Dr. Emmanuel Okonkwo, a senior official of the Central Bank of Nigeria. I have a business proposition of $45.5 million USD. I require your assistance to transfer these funds overseas. You will receive 30% commission. Please reply with your full name and bank details.",This email is a well-known scam called a '419 fraud' — a fraudster is pretending,Nigerian 419 advance-fee fraud. Unsolicited contact from self-identified foreign official. Implausibly large sum. 30% commission lure. Requests banking details.
+"Dear valued customer,
+
+Your Netflix subscription has expired. Update your payment details to continue watching:
+http://netflix-billing-update.xyz/payment
+
+Netflix Support",This is a scam email pretending to be from Netflix in order to steal your paymen,Netflix subscription phishing. Fake billing update request. Suspicious .xyz domain with Netflix brand. Payment credentials targeted.
+"Your IRS tax refund of $3,847 is pending. Verify your identity to receive your refund within 24 hours:
+http://irs-refund-verify.com/claim?amount=3847",This is a dangerous scam email pretending to be from the IRS to trick you into h,IRS impersonation. Fake tax refund claim. Urgency (24 hours). Non-official domain. Identity verification = credential theft.
